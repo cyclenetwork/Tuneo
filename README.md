@@ -1,7 +1,3 @@
----
-title: Privacy Policy – Tuneo Stream Player
----
-
 # Privacy Policy
 
 **Tuneo Stream Player** (formerly IPTV Flix - OTT, Live TV & Show)
